@@ -1,0 +1,56 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Keys, certificates & local logs
+*.pem
+*.key
+*.secret
+*.log
+
+# Virtual environments
+venv/
+.venv/
+venv_linux/
+cv_env/
+
+# Python bytecode & cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyd
+dist/
+build/
+*.egg-info/
+
+# Testing & Coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# IDE & Editor artifacts
+.vscode/
+.idea/
+*.swp
+*.swo
+*.tmp
+*.bak
+
+# Operating System artifacts
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Runtime-generated screenshots & media
+Screenshots/
+src/Screenshots/
+render_demo/
+
+# Documentation & tests (excluded from GitHub)
+docs/
+tests/
+
